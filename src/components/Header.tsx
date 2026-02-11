@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import logo from "@/assets/Lexical.svg";
 
 const Header = () => {
   return (
@@ -9,8 +10,8 @@ const Header = () => {
       transition={{ duration: 0.8, delay: 0.3 }}
     >
       <div className="container flex items-center justify-between">
-        <a href="#" className="font-display text-2xl tracking-tight text-foreground">
-          Lexical
+        <a href="#">
+          <img src={logo} alt="Lexical" className="h-8" />
         </a>
         <a
           href="#contact"
