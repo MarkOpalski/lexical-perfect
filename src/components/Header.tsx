@@ -4,7 +4,7 @@ import logo from "@/assets/Lexical.svg";
 const Header = () => {
   return (
     <motion.header
-      className="fixed top-0 left-0 right-0 z-50 py-6"
+      className="fixed top-0 left-0 right-0 z-50 py-6 bg-background/80 backdrop-blur-sm"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.8, delay: 0.3 }}
