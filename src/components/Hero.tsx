@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-end pb-20 md:pb-32 overflow-hidden">
+    <section className="relative min-h-screen flex items-end pb-20 md:pb-32 pt-24 md:pt-32 overflow-hidden">
       {/* Editorial grid lines */}
       <div className="editorial-grid-line left-[8.33%] hidden md:block" />
       <div className="editorial-grid-line left-[33.33%] hidden md:block" />
