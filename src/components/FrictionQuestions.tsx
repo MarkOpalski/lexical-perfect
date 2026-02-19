@@ -12,7 +12,7 @@ const questions = [
   "Every hour troubleshooting a portal or updating a page is an hour not spent on billable work."
 },
 {
-  question: "Worried clients can't reach you?",
+  question: "Missing clients who can't find you?",
   detail:
   "Contact forms that don't send, portals that lock out — these aren't minor annoyances. They're practice risks."
 }];
