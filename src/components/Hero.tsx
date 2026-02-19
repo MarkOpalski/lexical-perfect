@@ -36,8 +36,8 @@ const Hero = () => {
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 0.5 }}>
 
-            <p className="font-body text-base text-muted-foreground leading-relaxed mb-8">
-              We build the systems that keep the digital side of your practice running — so you never think about it.
+            <p className="font-body text-base text-muted-foreground leading-relaxed mb-8">We build the systems that keep the digital side of your practice running — so you don't have to think about it.
+
             </p>
             <a
               href="#contact"
