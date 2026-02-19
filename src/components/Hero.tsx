@@ -41,9 +41,9 @@ const Hero = () => {
             </p>
             <a
               href="#contact"
-              className="inline-flex items-center gap-3 font-body text-sm tracking-[0.15em] uppercase text-foreground border-b border-foreground pb-2 hover:text-primary hover:border-primary transition-colors duration-300 w-fit">
+              className="inline-flex items-center gap-3 font-body text-sm tracking-[0.15em] uppercase text-foreground border-b border-foreground pb-2 hover:text-primary hover:border-primary transition-colors duration-300 w-fit">GET IN TOUCH →
 
-              Get your reliability roadmap
+
               <span aria-hidden="true">→</span>
             </a>
           </motion.div>
