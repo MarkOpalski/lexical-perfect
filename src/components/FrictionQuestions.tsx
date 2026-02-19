@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 const questions = [
 {
-  question: "Is your website costing you leads?",
+  question: "Losing leads from your website?",
   detail:
   "Prospects check your site before they call. If it's slow, broken, or outdated, they move on — and you never know."
 },
