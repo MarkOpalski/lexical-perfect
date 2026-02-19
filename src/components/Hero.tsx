@@ -14,11 +14,11 @@ const Hero = () => {
             className="col-span-12 md:col-span-8"
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
-          >
-            <p className="font-body text-sm tracking-[0.3em] uppercase text-muted-foreground mb-6">
-              NYC &middot; NJ &middot; CT
-            </p>
+            transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}>
+
+            
+
+
             <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-light leading-[0.95] tracking-tight text-foreground">
               Design
               <br />
@@ -34,15 +34,15 @@ const Hero = () => {
             className="col-span-12 md:col-span-3 md:col-start-10 flex flex-col justify-end mt-12 md:mt-0"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 1, delay: 0.5 }}
-          >
+            transition={{ duration: 1, delay: 0.5 }}>
+
             <p className="font-body text-base text-muted-foreground leading-relaxed mb-8">
               We build the systems that keep the digital side of your practice running — so you never think about it.
             </p>
             <a
               href="#contact"
-              className="inline-flex items-center gap-3 font-body text-sm tracking-[0.15em] uppercase text-foreground border-b border-foreground pb-2 hover:text-primary hover:border-primary transition-colors duration-300 w-fit"
-            >
+              className="inline-flex items-center gap-3 font-body text-sm tracking-[0.15em] uppercase text-foreground border-b border-foreground pb-2 hover:text-primary hover:border-primary transition-colors duration-300 w-fit">
+
               Get your reliability roadmap
               <span aria-hidden="true">→</span>
             </a>
@@ -54,8 +54,8 @@ const Hero = () => {
           initial={{ scaleX: 0 }}
           animate={{ scaleX: 1 }}
           transition={{ duration: 1.2, delay: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          style={{ transformOrigin: "left" }}
-        />
+          style={{ transformOrigin: "left" }} />
+
       </div>
 
       {/* Issue number - editorial detail */}
@@ -63,12 +63,12 @@ const Hero = () => {
         className="absolute top-8 right-8 font-body text-xs tracking-[0.3em] uppercase text-muted-foreground hidden md:block"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ delay: 1.2 }}
-      >
+        transition={{ delay: 1.2 }}>
+
         Est. 2024
       </motion.div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default Hero;
