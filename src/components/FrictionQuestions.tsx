@@ -7,7 +7,7 @@ const questions = [
   "Prospects check your site before they call. If it's slow, broken, or outdated, they move on — and you never know."
 },
 {
-  question: "Spending your time fixing digital tools?",
+  question: "Wasting time on broken tools?",
   detail:
   "Every hour troubleshooting a portal or updating a page is an hour not spent on billable work."
 },
