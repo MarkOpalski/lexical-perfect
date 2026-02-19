@@ -67,7 +67,7 @@ const ContactForm = () => {
                     name="name"
                     type="text"
                     required
-                    className="w-full bg-transparent border-b border-secondary-foreground/30 pb-3 font-body text-base text-secondary-foreground focus:outline-none focus:border-primary transition-colors placeholder:text-secondary-foreground/50"
+                    className="w-full bg-secondary-foreground/10 border border-secondary-foreground/30 rounded-md px-4 py-3 font-body text-base text-secondary-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-colors placeholder:text-secondary-foreground/50"
                     placeholder="Jane Doe"
                   />
                 </div>
@@ -84,7 +84,7 @@ const ContactForm = () => {
                     name="firm"
                     type="text"
                     required
-                    className="w-full bg-transparent border-b border-secondary-foreground/30 pb-3 font-body text-base text-secondary-foreground focus:outline-none focus:border-primary transition-colors placeholder:text-secondary-foreground/50"
+                    className="w-full bg-secondary-foreground/10 border border-secondary-foreground/30 rounded-md px-4 py-3 font-body text-base text-secondary-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-colors placeholder:text-secondary-foreground/50"
                     placeholder="Doe & Associates"
                   />
                 </div>
@@ -101,7 +101,7 @@ const ContactForm = () => {
                     name="email"
                     type="email"
                     required
-                    className="w-full bg-transparent border-b border-secondary-foreground/30 pb-3 font-body text-base text-secondary-foreground focus:outline-none focus:border-primary transition-colors placeholder:text-secondary-foreground/50"
+                    className="w-full bg-secondary-foreground/10 border border-secondary-foreground/30 rounded-md px-4 py-3 font-body text-base text-secondary-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-colors placeholder:text-secondary-foreground/50"
                     placeholder="jane@doelaw.com"
                   />
                 </div>
@@ -117,7 +117,7 @@ const ContactForm = () => {
                     id="problem"
                     name="problem"
                     rows={3}
-                    className="w-full bg-transparent border-b border-secondary-foreground/30 pb-3 font-body text-base text-secondary-foreground focus:outline-none focus:border-primary transition-colors resize-none placeholder:text-secondary-foreground/50"
+                    className="w-full bg-secondary-foreground/10 border border-secondary-foreground/30 rounded-md px-4 py-3 font-body text-base text-secondary-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-colors resize-none placeholder:text-secondary-foreground/50"
                     placeholder="Our website hasn't been updated in years..."
                   />
                 </div>
