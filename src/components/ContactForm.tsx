@@ -20,7 +20,7 @@ const ContactForm = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-secondary-foreground/50 mb-8">
+            <p className="font-body text-xs tracking-[0.3em] uppercase text-secondary-foreground/70 mb-8">
               Start here
             </p>
             <h2 className="font-display text-4xl md:text-6xl font-light leading-tight mb-8">
@@ -30,7 +30,7 @@ const ContactForm = () => {
               <br />
               <em className="italic">roadmap.</em>
             </h2>
-            <p className="font-body text-base text-secondary-foreground/60 leading-relaxed max-w-sm">
+            <p className="font-body text-base text-secondary-foreground/80 leading-relaxed max-w-sm">
               Tell us what's not working. We'll assess your digital
               infrastructure and show you what reliable looks like.
             </p>
@@ -49,7 +49,7 @@ const ContactForm = () => {
                 <h3 className="font-display text-3xl font-light mb-4">
                   We'll be in touch.
                 </h3>
-                <p className="font-body text-sm text-secondary-foreground/60">
+                <p className="font-body text-sm text-secondary-foreground/80">
                   Expect to hear from us within one business day.
                 </p>
               </div>
@@ -58,7 +58,7 @@ const ContactForm = () => {
                 <div>
                   <label
                     htmlFor="name"
-                    className="font-body text-xs tracking-[0.2em] uppercase text-secondary-foreground/50 block mb-3"
+                    className="font-body text-xs tracking-[0.2em] uppercase text-secondary-foreground/70 block mb-3"
                   >
                     Your name
                   </label>
@@ -67,7 +67,7 @@ const ContactForm = () => {
                     name="name"
                     type="text"
                     required
-                    className="w-full bg-transparent border-b border-secondary-foreground/20 pb-3 font-body text-base text-secondary-foreground focus:outline-none focus:border-primary transition-colors placeholder:text-secondary-foreground/25"
+                    className="w-full bg-transparent border-b border-secondary-foreground/30 pb-3 font-body text-base text-secondary-foreground focus:outline-none focus:border-primary transition-colors placeholder:text-secondary-foreground/50"
                     placeholder="Jane Doe"
                   />
                 </div>
@@ -75,7 +75,7 @@ const ContactForm = () => {
                 <div>
                   <label
                     htmlFor="firm"
-                    className="font-body text-xs tracking-[0.2em] uppercase text-secondary-foreground/50 block mb-3"
+                    className="font-body text-xs tracking-[0.2em] uppercase text-secondary-foreground/70 block mb-3"
                   >
                     Firm name
                   </label>
@@ -84,7 +84,7 @@ const ContactForm = () => {
                     name="firm"
                     type="text"
                     required
-                    className="w-full bg-transparent border-b border-secondary-foreground/20 pb-3 font-body text-base text-secondary-foreground focus:outline-none focus:border-primary transition-colors placeholder:text-secondary-foreground/25"
+                    className="w-full bg-transparent border-b border-secondary-foreground/30 pb-3 font-body text-base text-secondary-foreground focus:outline-none focus:border-primary transition-colors placeholder:text-secondary-foreground/50"
                     placeholder="Doe & Associates"
                   />
                 </div>
@@ -92,7 +92,7 @@ const ContactForm = () => {
                 <div>
                   <label
                     htmlFor="email"
-                    className="font-body text-xs tracking-[0.2em] uppercase text-secondary-foreground/50 block mb-3"
+                    className="font-body text-xs tracking-[0.2em] uppercase text-secondary-foreground/70 block mb-3"
                   >
                     Email
                   </label>
@@ -101,7 +101,7 @@ const ContactForm = () => {
                     name="email"
                     type="email"
                     required
-                    className="w-full bg-transparent border-b border-secondary-foreground/20 pb-3 font-body text-base text-secondary-foreground focus:outline-none focus:border-primary transition-colors placeholder:text-secondary-foreground/25"
+                    className="w-full bg-transparent border-b border-secondary-foreground/30 pb-3 font-body text-base text-secondary-foreground focus:outline-none focus:border-primary transition-colors placeholder:text-secondary-foreground/50"
                     placeholder="jane@doelaw.com"
                   />
                 </div>
@@ -109,7 +109,7 @@ const ContactForm = () => {
                 <div>
                   <label
                     htmlFor="problem"
-                    className="font-body text-xs tracking-[0.2em] uppercase text-secondary-foreground/50 block mb-3"
+                    className="font-body text-xs tracking-[0.2em] uppercase text-secondary-foreground/70 block mb-3"
                   >
                     What's not working?
                   </label>
@@ -117,7 +117,7 @@ const ContactForm = () => {
                     id="problem"
                     name="problem"
                     rows={3}
-                    className="w-full bg-transparent border-b border-secondary-foreground/20 pb-3 font-body text-base text-secondary-foreground focus:outline-none focus:border-primary transition-colors resize-none placeholder:text-secondary-foreground/25"
+                    className="w-full bg-transparent border-b border-secondary-foreground/30 pb-3 font-body text-base text-secondary-foreground focus:outline-none focus:border-primary transition-colors resize-none placeholder:text-secondary-foreground/50"
                     placeholder="Our website hasn't been updated in years..."
                   />
                 </div>
